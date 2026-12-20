@@ -61,6 +61,17 @@ cargo run --example derive --features derive
 - [Security](SECURITY.md) – reporting a vulnerability privately.
 - [API documentation](https://docs.rs/form_builder) – every type and method, on docs.rs.
 
+## Related crates
+
+Other crates that ask for input in the terminal:
+
+- [asking](https://crates.io/crates/asking) – asynchronous prompts.
+- [cliclack](https://crates.io/crates/cliclack) – minimal, opinionated prompts, after the Clack package for Node.js.
+- [demand](https://crates.io/crates/demand) – a library of command-line prompts.
+- [dialoguer](https://crates.io/crates/dialoguer) – a command-line prompting library.
+- [inquire](https://crates.io/crates/inquire) – interactive prompts for the terminal.
+- [requestty](https://crates.io/crates/requestty) – a collection of interactive command-line prompts.
+
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
