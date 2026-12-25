@@ -10,7 +10,7 @@ documentation = "https://docs.rs/form_builder"
 readme = "README.md"
 keywords = ["form", "builder", "validation", "fields", "input"]
 categories = ["command-line-interface"]
-exclude = [".github/", ".markright.toml"]
+exclude = [".github/", ".markright.toml", "sonar-project.properties"]
 
 [workspace]
 members = ["derive"]
