@@ -1,3 +1,7 @@
+<p align="center">
+    <img alt="" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white">
+</p>
+
 # Form Builder
 
 Forms for the terminal: text fields parsed into any type, optional fields, and choices of one or several options
